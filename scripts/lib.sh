@@ -3,8 +3,8 @@
 
 export PREFIX="tillstack"
 export ENVIRONMENT="dev"
-export LOCATION="uksouth"
-export SUBSCRIPTION_NAME="tillstack"
+export LOCATION="ukwest"
+export SUBSCRIPTION_NAME="Pay-As-You-Go"
 
 export STATE_RG="${PREFIX}-${ENVIRONMENT}-tfstate-rg"
 export STATE_CONTAINER="tfstate"

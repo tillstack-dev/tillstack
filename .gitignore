@@ -1,0 +1,31 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+tfplan
+crash.log
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kubeconfig
+
+# Languages
+node_modules/
+.next/
+dist/
+coverage/
+__pycache__/
+.venv/
+.pytest_cache/
+target/
+
+# Editors and systems
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,13 @@
+name: actions-check
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  hello:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - run: echo "GitHub Actions works in $GITHUB_REPOSITORY"

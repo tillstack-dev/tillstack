@@ -1,0 +1,11 @@
+directory:
+  - .
+framework:
+  - terraform
+  - dockerfile
+  - helm
+  - github_actions
+skip-path:
+  - \.terraform/
+compact: true
+quiet: true
